@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+my_venv/
+
+# Model files (optional)
+*.keras
+*.h5
+
+# Dataset files
+*.tfrecord
+data/
+
+# OS files
+.DS_Store
+Thumbs.db
